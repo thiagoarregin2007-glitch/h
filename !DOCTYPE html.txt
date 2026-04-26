@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Carrera por la Nafta</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(black, #111);
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      background: black;
+      padding: 20px;
+      font-size: 30px;
+      color: lime;
+      box-shadow: 0 0 20px lime;
+    }
+
+    .container {
+      padding: 20px;
+    }
+
+    .card {
+      background: #222;
+      margin: 20px auto;
+      padding: 20px;
+      width: 80%;
+      border-radius: 15px;
+      box-shadow: 0 0 15px red;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 20px;
+      background: red;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: orange;
+      transform: scale(1.1);
+    }
+
+    .car {
+      font-size: 50px;
+      animation: mover 2s infinite alternate;
+    }
+
+    @keyframes mover {
+      from { transform: translateX(-50px); }
+      to { transform: translateX(50px); }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>🏎️ Carrera por la Nafta</header>
+
+<div class="container">
+
+  <div class="car">🚗</div>
+
+  <div class="card">
+    <h2>📖 Historia</h2>
+    <p>Te quedaste sin nafta en la ruta... ahora tenés que sobrevivir juntando combustible.</p>
+  </div>
+
+  <div class="card">
+    <h2>🎮 Cómo jugar</h2>
+    <p>Usá las flechas ⬅️➡️ para moverte, juntá nafta ⛽ y evitá chocar 🚧</p>
+  </div>
+
+  <div class="card">
+    <h2>🔥 Objetivo</h2>
+    <p>Sobrevivir el mayor tiempo posible sin quedarte sin combustible.</p>
+  </div>
+
+  <button onclick="alert('Pronto vas a poder jugar 😎')">🚀 Jugar</button>
+
+</div>
+
+</body>
+</html>
